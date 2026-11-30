@@ -1,0 +1,12 @@
+{
+  "name": "smarttrade-ai",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "npm --prefix backend run dev"
+  },
+  "dependencies": {
+    "openai": "^7.65.0"
+  }
+}

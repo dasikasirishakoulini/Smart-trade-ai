@@ -1,0 +1,27 @@
+.agent-response {
+    margin-top: 16px;
+    padding: 16px;
+    background: #172536;
+    border: 1px solid #34485e;
+    border-radius: 8px;
+    color: #e5edf5;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+  
+  .agent-response strong {
+    display: block;
+    margin-bottom: 10px;
+    color: #65d6a0;
+  }
+  
+  .agent-input {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .agent-input input {
+    flex: 1;
+    min-width: 0;
+  }
