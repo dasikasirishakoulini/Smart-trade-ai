@@ -9,7 +9,7 @@ type Rfq = {
   notional: number; status: string; spreadBps: number|null; requestedAt: string;
 };
 type Market = { usd5y:number; usd2y:number; eur10y:number; gbp1y:number; updatedAt:string };
-const API = "http://localhost:4000";
+const API = "https://smart-trade-ai-38kk.onrender.com";
 
 const money = (n:number) => new Intl.NumberFormat("en-US", {style:"currency",currency:"USD",maximumFractionDigits:0}).format(n);
 const initialMarket: Market = { usd5y:4.125, usd2y:4.02, eur10y:2.48, gbp1y:4.31, updatedAt:new Date().toISOString() };
@@ -67,7 +67,7 @@ export default function App() {
 
   useEffect(() => { void load(); },[load]);
   useEffect(() => {
-    const ws = new WebSocket("ws://localhost:4000");
+    const ws = new WebSocket("wss://smart-trade-ai-38kk.onrender.com");
     ws.onopen = () => setConnected(true);
     ws.onclose = () => setConnected(false);
     ws.onmessage = event => {
