@@ -4,7 +4,7 @@ import cors from "cors";
 import { createServer } from "http";
 import { WebSocketServer } from "ws";
 import { z } from "zod";
-import Configuration, { OpenAI } from "openai";
+import  OpenAI  from "openai";
 
 type RfqStatus = "PENDING" | "PRICING" | "QUOTED" | "ACCEPTED" | "REJECTED" | "EXPIRED";
 type Rfq = {
